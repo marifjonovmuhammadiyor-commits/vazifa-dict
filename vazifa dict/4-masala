@@ -1,0 +1,8 @@
+ismi = ["Ali", "Vali", "Ali", "Zara", "Ali"]
+counts = {}
+for ism in ismi:
+    if ism in counts:
+        counts[ism] += 1
+    else:
+        counts[ism] = 1
+print(counts)

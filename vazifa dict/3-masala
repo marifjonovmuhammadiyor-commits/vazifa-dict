@@ -1,0 +1,4 @@
+oylik = {"Ali": 500000, "Vali": 450000, "Zara": 600000}
+qiymatlar = oylik.values()
+jami = sum(qiymatlar)
+print("Jami oylik:", jami)
